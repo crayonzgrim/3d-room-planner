@@ -1,0 +1,8 @@
+Model Information:
+* title:	Bunk Bed
+* source:	https://sketchfab.com/3d-models/bunk-bed-c9c4c5133fe645c3a50ce3601f342d5c
+* author:	Shorty_Digitan (https://sketchfab.com/Shorty_Digitan)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

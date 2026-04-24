@@ -1,0 +1,8 @@
+Model Information:
+* title:	Wardrobe
+* source:	https://sketchfab.com/3d-models/wardrobe-b8427a318d76418dafde7c37e0d4335c
+* author:	Roman62 (https://sketchfab.com/romanbushuev.2021)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

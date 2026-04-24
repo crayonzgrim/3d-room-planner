@@ -1,0 +1,8 @@
+Model Information:
+* title:	Bed Frame Model
+* source:	https://sketchfab.com/3d-models/bed-frame-model-4d0444df3bd64b49a7b3a93cd286bda9
+* author:	Lewis_007 (https://sketchfab.com/Lewis_007)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works
