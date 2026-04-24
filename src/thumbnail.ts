@@ -13,11 +13,18 @@ document.body.style.background = '#0b0f14'
 
 const params = new URLSearchParams(window.location.search)
 const type = params.get('type') as FurnitureType | null
-const def = type ? CATALOG[type] : null
+const def = (() => {
+  if (!type) {
+    throw new Error('Unknown furniture type: (missing)')
+  }
 
-if (!def) {
-  throw new Error(`Unknown furniture type: ${type ?? '(missing)'}`)
-}
+  const entry = CATALOG[type]
+  if (!entry) {
+    throw new Error(`Unknown furniture type: ${type}`)
+  }
+
+  return entry
+})()
 
 const renderer = new THREE.WebGLRenderer({
   antialias: true,
