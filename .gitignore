@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
+*.log
+.env
+.env.*
+!.env.example
+
+# Playwright/test artifacts
+.playwright-mcp/
+/*.png
+*.tsbuildinfo
