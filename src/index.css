@@ -1,0 +1,40 @@
+@import url('https://rsms.me/inter/inter.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: #0b0f14;
+  color: #d6dfef;
+  font-family:
+    'Inter',
+    ui-sans-serif,
+    system-ui,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+canvas {
+  display: block;
+  outline: none;
+  touch-action: none;
+}
+
+kbd {
+  display: inline-block;
+  padding: 0 0.3rem;
+  border: 1px solid rgba(138, 155, 184, 0.3);
+  border-radius: 3px;
+  background: rgba(17, 24, 38, 0.7);
+  font-size: 0.75em;
+}
